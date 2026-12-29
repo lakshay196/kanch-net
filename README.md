@@ -61,3 +61,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Artisan 9000000003 is Imran, whose seeded blue pile illustrates an incompatible colour.
 
+- Buyer 9000000030 opens the buyer home and can post additional demands.
+
