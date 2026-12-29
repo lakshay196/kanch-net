@@ -107,3 +107,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Start the demo-piece flow from Ramesh's chat for the buyer demand.
 
+- The buyer can accept or reject the submitted demo piece.
+
