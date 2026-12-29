@@ -129,3 +129,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Rejected quantities are excluded from the released amount.
 
+- Reliability reflects accepted pieces divided by accepted plus rejected pieces after QC.
+
