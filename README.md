@@ -87,3 +87,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - ORD-001 is a seeded demand and cannot be cancelled from the buyer screen.
 
+- The artisan feed shows buyer demand so households can inspect what is needed.
+
