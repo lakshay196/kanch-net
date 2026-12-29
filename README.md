@@ -63,3 +63,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Buyer 9000000030 opens the buyer home and can post additional demands.
 
+- Collector 9000000010 opens the pickup screen to record quality checks.
+
