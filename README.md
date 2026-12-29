@@ -71,3 +71,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Use Demo help on login to reveal the seeded demo accounts.
 
+- Artisan pages start in Hindi; buyer pages start in English.
+
