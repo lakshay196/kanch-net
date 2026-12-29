@@ -91,3 +91,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - The buyer feed shows posted household stock for comparison.
 
+- Matching checks product specifications before considering locality.
+
