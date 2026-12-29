@@ -85,3 +85,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Extra buyer demands may be cancelled before the demo is accepted.
 
+- ORD-001 is a seeded demand and cannot be cancelled from the buyer screen.
+
