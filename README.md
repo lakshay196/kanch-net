@@ -117,3 +117,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - The booking step represents roughly one quarter of the lot value.
 
+- Confirm moves the simulated remainder into the in-app pool ledger.
+
