@@ -79,3 +79,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Textile appears as making in process and is not enabled for stock posting.
 
+- The starter buyer demand is ORD-001.
+
