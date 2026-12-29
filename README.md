@@ -103,3 +103,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - The map uses vendored Leaflet assets and OpenStreetMap tiles.
 
+- Open `/map` to view the localities used in the demo.
+
