@@ -111,3 +111,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Accepting a demo locks the demand quantity in the prototype.
 
+- Rejecting a demo leaves the pile available for another buyer.
+
