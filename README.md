@@ -127,3 +127,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Settlement releases value for accepted pieces after quality check.
 
+- Rejected quantities are excluded from the released amount.
+
