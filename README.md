@@ -99,3 +99,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Distance ranks piles that already satisfy the requested specifications.
 
+- Map pins show demo localities rather than live device locations.
+
