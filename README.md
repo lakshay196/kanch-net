@@ -119,3 +119,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Confirm moves the simulated remainder into the in-app pool ledger.
 
+- The money pool is a demonstration ledger stored in browser data.
+
