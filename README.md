@@ -52,3 +52,8 @@ Send builders these from `team-guide/`:
 - their role file
 
 Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on this same repo.
+
+## Demo walkthrough notes
+
+- Use one browser window and log in again as another role to see the shared local demo state.
+
