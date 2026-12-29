@@ -125,3 +125,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - The collector records collected, good, and broken quantities during QC.
 
+- Settlement releases value for accepted pieces after quality check.
+
