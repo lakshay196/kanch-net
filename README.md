@@ -93,3 +93,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Matching checks product specifications before considering locality.
 
+- A blue pile does not match a demand for red glass bangles.
+
