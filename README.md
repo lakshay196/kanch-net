@@ -121,3 +121,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - The money pool is a demonstration ledger stored in browser data.
 
+- No live UPI, bank transfer, or escrow transaction takes place.
+
