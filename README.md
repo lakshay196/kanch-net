@@ -83,3 +83,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Add a demand from the buyer account to explore extra demand handling.
 
+- Extra buyer demands may be cancelled before the demo is accepted.
+
