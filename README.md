@@ -81,3 +81,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - The starter buyer demand is ORD-001.
 
+- Add a demand from the buyer account to explore extra demand handling.
+
