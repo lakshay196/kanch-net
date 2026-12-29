@@ -123,3 +123,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - No live UPI, bank transfer, or escrow transaction takes place.
 
+- The collector records collected, good, and broken quantities during QC.
+
