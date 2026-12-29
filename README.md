@@ -65,3 +65,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Collector 9000000010 opens the pickup screen to record quality checks.
 
+- Coordinator 9000000020 opens matching for staff review.
+
