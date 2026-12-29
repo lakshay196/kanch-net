@@ -97,3 +97,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Matching explains why an incompatible pile is out.
 
+- Distance ranks piles that already satisfy the requested specifications.
+
