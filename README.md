@@ -113,3 +113,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Rejecting a demo leaves the pile available for another buyer.
 
+- Confirm remains unavailable until a demo piece has been accepted.
+
