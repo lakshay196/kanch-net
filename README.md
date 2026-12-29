@@ -75,3 +75,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Use the language switch to view the other supported interface language.
 
+- Pottery appears as making in process and is not enabled for stock posting.
+
