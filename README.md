@@ -59,3 +59,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Artisan 9000000001 is Ramesh; Artisan 9000000002 is Suresh.
 
+- Artisan 9000000003 is Imran, whose seeded blue pile illustrates an incompatible colour.
+
