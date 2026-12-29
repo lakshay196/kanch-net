@@ -73,3 +73,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Artisan pages start in Hindi; buyer pages start in English.
 
+- Use the language switch to view the other supported interface language.
+
