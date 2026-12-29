@@ -131,3 +131,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Reliability reflects accepted pieces divided by accepted plus rejected pieces after QC.
 
+- Seed reliability values are shown before a household has QC results.
+
