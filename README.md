@@ -77,3 +77,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Pottery appears as making in process and is not enabled for stock posting.
 
+- Textile appears as making in process and is not enabled for stock posting.
+
