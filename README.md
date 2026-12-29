@@ -115,3 +115,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Confirm remains unavailable until a demo piece has been accepted.
 
+- The booking step represents roughly one quarter of the lot value.
+
