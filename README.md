@@ -69,3 +69,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Enter the demo code `1234` for each seeded phone account.
 
+- Use Demo help on login to reveal the seeded demo accounts.
+
