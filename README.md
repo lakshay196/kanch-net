@@ -105,3 +105,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Open `/map` to view the localities used in the demo.
 
+- Start the demo-piece flow from Ramesh's chat for the buyer demand.
+
