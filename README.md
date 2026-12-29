@@ -67,3 +67,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Coordinator 9000000020 opens matching for staff review.
 
+- Enter the demo code `1234` for each seeded phone account.
+
