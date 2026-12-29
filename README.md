@@ -89,3 +89,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - The artisan feed shows buyer demand so households can inspect what is needed.
 
+- The buyer feed shows posted household stock for comparison.
+
