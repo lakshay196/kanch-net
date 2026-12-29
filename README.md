@@ -57,3 +57,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - Use one browser window and log in again as another role to see the shared local demo state.
 
+- Artisan 9000000001 is Ramesh; Artisan 9000000002 is Suresh.
+
