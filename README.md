@@ -95,3 +95,5 @@ Lead uses Cursor. Person A, B, C use ChatGPT (teacher) + Antigravity (code) on t
 
 - A blue pile does not match a demand for red glass bangles.
 
+- Matching explains why an incompatible pile is out.
+
